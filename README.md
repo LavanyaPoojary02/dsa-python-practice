@@ -14,7 +14,8 @@ My Python solutions to DSA problem🛜
 9. Missing Number
 10. Divisible Three
 11. Finding Vowels
-12. Target Number 
+12. Target Number
+13. Student Result
 
 ## Language
 Python
